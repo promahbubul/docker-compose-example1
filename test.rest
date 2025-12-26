@@ -1,0 +1,14 @@
+###
+GET http://localhost:9001/setup
+
+###
+
+POST http://localhost:9000/
+Content-Type: application/json
+
+{
+  "name": "Mahbub",
+  "location": "177 hello world street"
+}
+
+###
